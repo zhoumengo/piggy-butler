@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+  <rect width="240" height="240" rx="28" fill="#FFFBF5"/>
+  <circle cx="120" cy="126" r="88" fill="#FFF1E2"/>
+  <!-- Soft ground shadow -->
+  <ellipse cx="120" cy="204" rx="72" ry="11" fill="#F0DFD0"/>
+
+  <!-- Cute pastel fridge on the right -->
+  <rect x="134" y="54" width="66" height="146" rx="14" fill="#EBF7F2" stroke="#6B473C" stroke-width="4.5" stroke-linejoin="round"/>
+  <line x1="134" y1="104" x2="200" y2="104" stroke="#6B473C" stroke-width="4"/>
+  <rect x="145" y="72" width="6" height="18" rx="3" fill="#6B473C"/>
+  <rect x="145" y="118" width="6" height="28" rx="3" fill="#6B473C"/>
+  <!-- Fridge cute snowflake sparkle -->
+  <path d="M174 74v14M167 81h14M169 76l10 10M179 76l-10 10" stroke="#7BBFA8" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Piggy body -->
+  <path d="M58 144c0-26 20-44 46-44s46 18 46 44v26c0 18-14 30-34 30H92c-20 0-34-12-34-30v-26z" fill="#FFD6D4" stroke="#6B473C" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Mini cream apron -->
+  <path d="M78 146h52v34c0 10-8 16-26 16s-26-6-26-16v-34z" fill="#FFF8EE" stroke="#6B473C" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M92 162h24v16c0 5-5 8-12 8s-12-3-12-8v-16z" fill="#FFE8DC" stroke="#6B473C" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Hooves / feet -->
+  <ellipse cx="84" cy="198" rx="11" ry="8" fill="#9A6F62" stroke="#6B473C" stroke-width="3.8"/>
+  <ellipse cx="124" cy="198" rx="11" ry="8" fill="#9A6F62" stroke="#6B473C" stroke-width="3.8"/>
+  <!-- Curly tail -->
+  <path d="M58 176c-10 0-16-8-12-15 3-5 10-3 9 3-1 5-8 6-13 2" stroke="#6B473C" stroke-width="3.8" stroke-linecap="round"/>
+
+  <!-- Piggy head -->
+  <ellipse cx="104" cy="100" rx="44" ry="38" fill="#FFD6D4" stroke="#6B473C" stroke-width="4.5"/>
+  <!-- Floppy ears -->
+  <path d="M68 78c-12-14-4-28 11-22 7 3 12 9 14 14" fill="#FFD6D4" stroke="#6B473C" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M140 78c12-14 4-28-11-22-7 3-12 9-14 14" fill="#FFD6D4" stroke="#6B473C" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Highlight -->
+  <ellipse cx="90" cy="76" rx="10" ry="5" fill="#FFF0EE" opacity="0.8"/>
+  <!-- Rosy cheeks -->
+  <ellipse cx="76" cy="108" rx="10" ry="6.5" fill="#F9A7A2" opacity="0.72"/>
+  <ellipse cx="132" cy="108" rx="10" ry="6.5" fill="#F9A7A2" opacity="0.72"/>
+  <!-- Happy eyes -->
+  <path d="M80 96c2-5 8-5 10 0" stroke="#6B473C" stroke-width="3.8" stroke-linecap="round"/>
+  <path d="M118 96c2-5 8-5 10 0" stroke="#6B473C" stroke-width="3.8" stroke-linecap="round"/>
+  <!-- Snout -->
+  <ellipse cx="104" cy="108" rx="16" ry="11.5" fill="#F7A79B" stroke="#6B473C" stroke-width="3.8"/>
+  <ellipse cx="98.5" cy="108" rx="2.6" ry="4" fill="#6B473C"/>
+  <ellipse cx="109.5" cy="108" rx="2.6" ry="4" fill="#6B473C"/>
+  <!-- Smile -->
+  <path d="M94 123c5 5 15 5 20 0" stroke="#6B473C" stroke-width="3.4" stroke-linecap="round"/>
+
+  <!-- Peach-coral bow tie -->
+  <path d="M104 139l-15-8c-3-1-5 1-5 4v10c0 3 2 5 5 4l15-8z" fill="#F07A68" stroke="#6B473C" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M104 139l15-8c3-1 5 1 5 4v10c0 3-2 5-5 4l-15-8z" fill="#F07A68" stroke="#6B473C" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="99" y="134" width="10" height="11" rx="4" fill="#F48E7E" stroke="#6B473C" stroke-width="3.4"/>
+
+  <!-- Cute leafy veggie + carrot held in left paw -->
+  <path d="M48 134c-8-14 6-26 17-16 6-10 20-2 14 12-5 10-16 14-24 10z" fill="#8CD09F" stroke="#6B473C" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M56 154l22-18 8 10-22 18c-5 3-11-4-8-10z" fill="#F8A15E" stroke="#6B473C" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Left paw hugging veggies -->
+  <path d="M62 152c10 4 19 2 22-4" stroke="#6B473C" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Tiny sparkles -->
+  <path d="M44 76l2.5 5.5 5.5 2.5-5.5 2.5-2.5 5.5-2.5-5.5-5.5-2.5 5.5-2.5z" fill="#F3A6A0"/>
+  <circle cx="204" cy="48" r="4" fill="#F6C27D"/>
+</svg>

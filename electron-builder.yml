@@ -1,0 +1,16 @@
+appId: com.piggy.butler
+productName: 猪猪管家
+directories:
+  output: release
+files:
+  - dist/**/*
+  - package.json
+asar: true
+asarUnpack:
+  - dist/main/sql-wasm.wasm
+win:
+  icon: build/icon.ico
+  target: portable
+  signAndEditExecutable: false
+portable:
+  artifactName: '猪猪管家-${version}-portable.exe'

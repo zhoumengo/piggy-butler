@@ -1,0 +1,27 @@
+{
+  "canvas": "#FFFBF7",
+  "sidebar": "#FFFDFB",
+  "ink": "#3F2B26",
+  "warm": {
+    "50": "#FCF7F3",
+    "100": "#F9F1EB",
+    "200": "#F2E4DC",
+    "300": "#CDB7AB",
+    "400": "#A48A7E",
+    "500": "#856B63",
+    "600": "#70564E",
+    "700": "#5B423A"
+  },
+  "coral": {
+    "DEFAULT": "#E46B7D",
+    "hover": "#D05568",
+    "soft": "#FFF0F2",
+    "line": "#F5C2CB",
+    "ink": "#C2455A",
+    "deep": "#B23D52",
+    "on": "#200F0C"
+  },
+  "expense": { "DEFAULT": "#D9485F", "ink": "#B83B50" },
+  "income": { "DEFAULT": "#1E8E6E", "ink": "#187558" },
+  "chart": { "grid": "#EFE2DA", "axis": "#7C635B", "plum": "#79546F", "ochre": "#B47728", "sage": "#4C826F" }
+}

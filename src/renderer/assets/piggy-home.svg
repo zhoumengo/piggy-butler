@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+  <rect width="240" height="240" rx="28" fill="#FFFBF5"/>
+  <circle cx="120" cy="126" r="88" fill="#FFF1E2"/>
+  <!-- Soft ground shadow -->
+  <ellipse cx="120" cy="204" rx="68" ry="11" fill="#F0DFD0"/>
+
+  <!-- Piggy body -->
+  <path d="M66 138c0-26 22-44 54-44s54 18 54 44v28c0 20-16 34-38 34h-32c-22 0-38-14-38-34v-28z" fill="#FFD6D4" stroke="#6B473C" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Hooves -->
+  <ellipse cx="94" cy="198" rx="12" ry="8.5" fill="#9A6F62" stroke="#6B473C" stroke-width="3.8"/>
+  <ellipse cx="146" cy="198" rx="12" ry="8.5" fill="#9A6F62" stroke="#6B473C" stroke-width="3.8"/>
+  <!-- Curly tail -->
+  <path d="M174 176c10 0 16-8 12-15-3-5-10-3-9 3 1 5 8 6 13 2" stroke="#6B473C" stroke-width="3.8" stroke-linecap="round"/>
+
+  <!-- Piggy head -->
+  <ellipse cx="120" cy="96" rx="46" ry="39" fill="#FFD6D4" stroke="#6B473C" stroke-width="4.5"/>
+  <!-- Floppy ears -->
+  <path d="M82 74c-12-15-4-29 12-23 7 3 12 9 14 14" fill="#FFD6D4" stroke="#6B473C" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M158 74c12-15 4-29-12-23-7 3-12 9-14 14" fill="#FFD6D4" stroke="#6B473C" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Forehead sheen -->
+  <ellipse cx="105" cy="72" rx="11" ry="5" fill="#FFF0EE" opacity="0.82"/>
+  <!-- Rosy cheeks -->
+  <ellipse cx="90" cy="105" rx="10.5" ry="6.5" fill="#F9A7A2" opacity="0.72"/>
+  <ellipse cx="150" cy="105" rx="10.5" ry="6.5" fill="#F9A7A2" opacity="0.72"/>
+  <!-- Happy eyes -->
+  <path d="M95 92c2-5 8-5 10 0" stroke="#6B473C" stroke-width="3.8" stroke-linecap="round"/>
+  <path d="M135 92c2-5 8-5 10 0" stroke="#6B473C" stroke-width="3.8" stroke-linecap="round"/>
+  <!-- Snout -->
+  <ellipse cx="120" cy="104" rx="16.5" ry="11.5" fill="#F7A79B" stroke="#6B473C" stroke-width="3.8"/>
+  <ellipse cx="114.5" cy="104" rx="2.6" ry="4" fill="#6B473C"/>
+  <ellipse cx="125.5" cy="104" rx="2.6" ry="4" fill="#6B473C"/>
+  <!-- Smile -->
+  <path d="M110 119c5 5 15 5 20 0" stroke="#6B473C" stroke-width="3.4" stroke-linecap="round"/>
+
+  <!-- Peach-coral bow tie -->
+  <path d="M120 133l-14-7c-3-1-5 1-5 4v9c0 3 2 5 5 4l14-7z" fill="#F07A68" stroke="#6B473C" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M120 133l14-7c3-1 5 1 5 4v9c0 3-2 5-5 4l-14-7z" fill="#F07A68" stroke="#6B473C" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="115" y="128" width="10" height="10" rx="4" fill="#F48E7E" stroke="#6B473C" stroke-width="3.4"/>
+
+  <!-- Cozy miniature house held in both paws -->
+  <rect x="142" y="128" width="10" height="18" rx="2" fill="#E89A8A" stroke="#6B473C" stroke-width="3.2"/>
+  <rect x="86" y="152" width="68" height="40" rx="8" fill="#FFF8EE" stroke="#6B473C" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M78 156l42-30 42 30" fill="#F27B8E" stroke="#6B473C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Door & warm glowing window -->
+  <path d="M111 192v-18c0-5 4-9 9-9s9 4 9 9v18" fill="#F6C27D" stroke="#6B473C" stroke-width="3.2"/>
+  <rect x="94" y="164" width="12" height="12" rx="3" fill="#BCE4D6" stroke="#6B473C" stroke-width="2.8"/>
+  <rect x="134" y="164" width="12" height="12" rx="3" fill="#BCE4D6" stroke="#6B473C" stroke-width="2.8"/>
+  <!-- Cute paws hugging house sides -->
+  <ellipse cx="83" cy="172" rx="10" ry="7.5" fill="#9A6F62" stroke="#6B473C" stroke-width="3.6"/>
+  <ellipse cx="157" cy="172" rx="10" ry="7.5" fill="#9A6F62" stroke="#6B473C" stroke-width="3.6"/>
+
+  <!-- Little coral heart rising from chimney -->
+  <path d="M150 116c0-4 5-6 8-2 3-4 8-2 8 2 0 5-8 9-8 9s-8-4-8-9z" fill="#F27B8E"/>
+  <!-- Sparkles -->
+  <path d="M52 84l2.5 5.5 5.5 2.5-5.5 2.5-2.5 5.5-2.5-5.5-5.5-2.5 5.5-2.5z" fill="#F6C27D"/>
+  <circle cx="192" cy="78" r="4" fill="#F3A6A0"/>
+</svg>
